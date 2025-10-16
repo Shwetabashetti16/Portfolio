@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      display: inline-block;
+    }
+
+    nav {
+      display: inline-block;
+      margin-left: 30px;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      margin: 0 10px;
+      font-weight: bold;
+      font-size: 2em;
+      cursor: pointer;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    nav button:hover,
+    nav button.active {
+      background-color: #0056b3;
+      outline: none;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #ccc;
+      min-height: 300px;
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #007bff;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+
+    button.submit-btn {
+      background-color: #007bff;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button.submit-btn:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      color: #666;
+      background: #eee;
+      font-size: 0.9em;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 20px auto;
+      border: 4px solid #007bff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <nav>
+    <button class="tab-btn active" data-target="home">Home</button>
+    <button class="tab-btn" data-target="resume">Resume</button>
+    <button class="tab-btn" data-target="bio">Bio-data</button>
+    <button class="tab-btn" data-target="projects">Projects</button>
+    <button class="tab-btn" data-target="contact">Contact</button>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="active">
+    <h2>WELCOME</h2>
+    <!-- 📷 Photo Placeholder -->
+    <img src="shweta.png" alt="Your Photo" class="profile-photo" />
+    <p>Hi, I am <strong>SHWETA BASHETTI</strong>
+     <P>WELCOME TO MY PORTFOLIO</P> 
+     <p>A software developer passionate about building innovative and efficient web applications AND 
+      My goal is to create meaningful projects that make a positive impact and reflect creativity,innovation,and technical excellence.</p>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <h3>Name</h3>
+    <ul>
+      <li>SHWETA BASHETTI</li>
+    </ul>
+
+    <h3>Education</h3>
+    <ul>
+      <li>B.E in Computer Science</li>
+      <li>AJ Institute of Engineering (2023-2027)</li>
+    </ul>
+
+    <h3>Work Experience</h3>
+    <ul>
+      <li>Software Engineer at Tech Company </li>
+    </ul>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React, Node.js</li>
+      <li>Python, SQL</li>
+      <li>C , C++</li>
+    </ul>
+
+    <h3>Hobbies</h3>
+    <ul>
+     <li> Reading Books</li>
+     <li> Playing Games</li>
+
+    </ul>
+  </section>
+
+  <!-- BIO-DATA -->
+  <section id="bio">
+    <h2>Bio-data</h2>
+    <table>
+      <tr><th>Name</th><td>SHWETA BASHETTI</td></tr>
+      <tr><th>Father Name</th><td>Sharankumar</td></tr>
+      <tr><th>Mother Name</th><td>Savitri</td></tr>
+      <tr><th>Date of Birth</th><td>16 SEP 2004</td></tr>
+      <tr><th>Email</th><td>shwetabashetti36@gmail.com</td></tr>
+      <tr><th>Phone</th><td>+946793007</td></tr>
+      <tr><th>Address</th><td>787,kottar chowki, Manglore, India</td></tr>
+      <tr><th>Languages</th><td>English,kannada</td></tr>
+    </table>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <h3>Project 1: Portfolio Website</h3>
+    <p>Created a personal portfolio website using HTML, CSS, and JavaScript.</p>
+
+    <h3>Project 2: To-Do App</h3>
+    <p>A to-do list app built with React to manage daily tasks.</p>
+
+    <h3>Project 3: Blog Platform</h3>
+    <p>Developed a blogging platform with Node.js and MongoDB.</p>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="5" required></textarea><br />
+
+      <button type="submit" class="submit-btn">Send</button>
+    </form>
+    <p id="formMessage" style="color:green; margin-top: 10px;"></p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 [Shweta Bashetti]. All rights reserved.</p>
+</footer>
+
+<script>
+  // Tab navigation
+  const buttons = document.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('main section');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const target = btn.getAttribute('data-target');
+      sections.forEach(section => {
+        section.classList.toggle('active', section.id === target);
+      });
+    });
+  });
+
+  // Contact form handler
+  const form = document.getElementById('contactForm');
+  const formMessage = document.getElementById('formMessage');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    formMessage.textContent = "Thank you for contacting me!";
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
